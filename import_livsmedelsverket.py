@@ -1,12 +1,6 @@
 import requests
 
 BASE_URL = "https://dataportal.livsmedelsverket.se/livsmedel/api/v1"
-
-response = requests.get(f"{BASE_URL}/livsmedel", params={"offset": 0, "limit": 5})
-
-import requests
-
-BASE_URL = "https://dataportal.livsmedelsverket.se/livsmedel/api/v1"
 PAGE_SIZE = 500
 
 
