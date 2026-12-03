@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated data: can be recreated with the import script
+data/food.db
+data/cache/
+
+# Editor/OS files
+.vscode/
+.DS_Store
